@@ -40,7 +40,7 @@
     "title": "Summary",
     "columns": 1,
     "hidden": false,
-    "content": "<p>Software engineer with <strong>5+ years</strong> building products <strong>end to end</strong> across <strong>Go</strong>, <strong>TypeScript</strong>, and <strong>Rust</strong>, from backend services and <strong>microservices</strong> to <strong>local-first</strong> tooling with <strong>LLM</strong> integration. Experienced with <strong>gRPC</strong>/<strong>GraphQL</strong>/<strong>REST</strong>, <strong>PostgreSQL</strong>/<strong>SQLite</strong>, and <strong>Docker</strong>, delivering fast, high-quality results in startup and enterprise environments.</p>"
+    "content": "<p>Software engineer with <strong>5+ years</strong> building products <strong>end to end</strong> across <strong>Go</strong>, <strong>TypeScript</strong>, and <strong>Rust</strong>, from backend services and <strong>microservices</strong> to <strong>local-first</strong> tools, <strong>LLM</strong> integration, and native mobile app development. Currently building <strong>Popsule</strong>, a home for personal software, and <strong>Electrolux's</strong> aftermarket e-commerce webshop. Experienced with <strong>gRPC</strong>/<strong>GraphQL</strong>/<strong>REST</strong>, <strong>PostgreSQL</strong>/<strong>SQLite</strong>, <strong>WebAssembly</strong>, and <strong>Docker</strong>.</p>"
   },
   "sections": {
     "profiles": {
@@ -184,6 +184,20 @@
       "hidden": false,
       "items": [
         {
+          "id": "proj-popsule",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": true
+          },
+          "name": "Popsule",
+          "period": "2026 - Present",
+          "website": {
+            "url": "https://popsule.app",
+            "label": ""
+          },
+          "description": "<ul><li><p>Building <strong>Popsule</strong>, an invite-only beta for personal software: AI-written one-file apps run sealed and offline with native widgets, reminders and quick actions.</p></li><li><p>Built the <strong>iOS app</strong> (SwiftUI, WidgetKit), the <strong>React web workspace</strong>, and a shared <strong>Rust core</strong> with <strong>UniFFI</strong> bindings for iOS and Android.</p></li><li><p>Built the <strong>Rust</strong> backend (Axum, SQLx, PostgreSQL) with encrypted sync and MCP connections; designed the 7-day capsule lifecycle.</p></li><li><p>Stack: <strong>Rust</strong>, <strong>Swift</strong>, <strong>Kotlin</strong>, <strong>TypeScript</strong>, <strong>PostgreSQL</strong>.</p></li></ul>"
+        },
+        {
           "id": "proj-khayal",
           "hidden": false,
           "options": {
@@ -196,20 +210,6 @@
             "label": ""
           },
           "description": "<ul><li><p>Local-first second brain in <strong>Go</strong>: captures notes via CLI and PWA, processes them with a <strong>local LLM</strong> (Ollama), and stores everything as plain markdown. No accounts, no cloud, no telemetry.</p></li><li><p>Built <strong>hybrid search</strong> combining <strong>SQLite FTS5</strong> keyword matching with embedding-based semantic similarity, fused via <strong>Reciprocal Rank Fusion</strong>.</p></li><li><p>Shipped as two binaries (server + thin client) with the PWA embedded via <code>embed.FS</code>, an offline capture queue, and Homebrew distribution via GoReleaser.</p></li><li><p>Stack: <strong>Go</strong>, <strong>SQLite</strong>, <strong>Ollama</strong>, <strong>PWA</strong>.</p></li></ul>"
-        },
-        {
-          "id": "proj-smart-skills",
-          "hidden": false,
-          "options": {
-            "showLinkInTitle": true
-          },
-          "name": "Resume",
-          "period": "",
-          "website": {
-            "url": "https://github.com/armedev/resume",
-            "label": ""
-          },
-          "description": "<ul><li><p>Version-controlled resume with automated PDF generation via GitHub Actions and Docker.</p></li><li><p>Tag-based releases publish the PDF to GitHub Pages and GitHub Releases.</p></li><li><p>Designed a reproducible pipeline for resume updates with source-of-truth JSON.</p></li><li><p>Stack: <strong>Python</strong>, <strong>Docker</strong>, <strong>GitHub Actions</strong>.</p></li></ul>"
         },
         {
           "id": "proj-smart-skills",
@@ -255,9 +255,37 @@
           "proficiency": "",
           "level": 0,
           "keywords": [
-            "Actix-web",
+            "Axum",
+            "SQLx",
+            "UniFFI",
+            "WebAssembly",
             "CLI",
             "Clap"
+          ]
+        },
+        {
+          "id": "swift-skill",
+          "hidden": false,
+          "icon": "",
+          "name": "Swift",
+          "proficiency": "",
+          "level": 0,
+          "keywords": [
+            "SwiftUI",
+            "WidgetKit",
+            "ActivityKit"
+          ]
+        },
+        {
+          "id": "kotlin-skill",
+          "hidden": false,
+          "icon": "",
+          "name": "Kotlin",
+          "proficiency": "",
+          "level": 0,
+          "keywords": [
+            "Jetpack Compose",
+            "Coroutines"
           ]
         },
         {
